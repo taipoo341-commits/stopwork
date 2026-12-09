@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-09T15:46:31+08:00",
+  "updatedAt": "2026-12-10T07:34:50+08:00",
   "source": "https://www.dgpa.gov.tw",
   "pagesScanned": 51,
   "historyComplete": true,
@@ -16,19 +16,12 @@
     "day": 23
   },
   "dailyStatus": {
-    "ok": true,
-    "sourceDate": {
-      "rocYear": 115,
-      "month": 12,
-      "day": 9
-    },
-    "officialUpdatedAt": "2026/12/09 15:43:25",
-    "checkedAt": "2026-12-09T15:46:31+08:00",
-    "message": "",
-    "regionsCovered": [
-      "臺南市",
-      "高雄市"
-    ]
+    "ok": false,
+    "sourceDate": null,
+    "officialUpdatedAt": "",
+    "checkedAt": "2026-12-10T07:34:50+08:00",
+    "message": "網頁異常，請改手動輸入",
+    "errorCode": "format-error"
   },
   "reviewItems": [
     {
@@ -3116,79 +3109,79 @@
   "archiveRevisions": {
     "115|10|24|臺南市": {
       "pid": "13130",
-      "checkedAt": "2026-12-09T15:46:35.170297+08:00",
+      "checkedAt": "2026-12-10T07:35:54.045192+08:00",
       "officialUpdatedAt": "2026-10-24T00:09:41",
       "disposition": "no-full-day-closure"
     },
     "115|10|24|高雄市": {
       "pid": "13130",
-      "checkedAt": "2026-12-09T15:46:35.170297+08:00",
+      "checkedAt": "2026-12-10T07:35:54.045192+08:00",
       "officialUpdatedAt": "2026-10-24T00:09:41",
       "disposition": "no-full-day-closure"
     },
     "115|10|23|臺南市": {
       "pid": "13129",
-      "checkedAt": "2026-12-09T15:46:36.043352+08:00",
+      "checkedAt": "2026-12-10T07:36:34.863758+08:00",
       "officialUpdatedAt": "2026-10-23T20:21:50",
       "disposition": "full-day"
     },
     "115|10|23|高雄市": {
       "pid": "13129",
-      "checkedAt": "2026-12-09T15:46:36.043352+08:00",
+      "checkedAt": "2026-12-10T07:36:34.863758+08:00",
       "officialUpdatedAt": "2026-10-23T20:21:50",
       "disposition": "full-day"
     },
     "115|9|1|高雄市": {
       "pid": "13095",
-      "checkedAt": "2026-12-09T15:46:40.025013+08:00",
+      "checkedAt": "2026-12-10T07:37:37.174533+08:00",
       "officialUpdatedAt": "2026-09-01T17:47:41",
       "disposition": "school-only"
     },
     "115|8|31|高雄市": {
       "pid": "13093",
-      "checkedAt": "2026-12-09T15:46:41.209673+08:00",
+      "checkedAt": "2026-12-10T07:37:37.938786+08:00",
       "officialUpdatedAt": "2026-08-31T21:07:30",
       "disposition": "no-full-day-closure"
     },
     "115|8|26|高雄市": {
       "pid": "13090",
-      "checkedAt": "2026-12-09T15:46:42.818710+08:00",
+      "checkedAt": "2026-12-10T07:37:58.706423+08:00",
       "officialUpdatedAt": "2026-08-26T00:09:48",
       "disposition": "manual-closure-type"
     },
     "115|8|25|臺南市": {
       "pid": "13086",
-      "checkedAt": "2026-12-09T15:46:44.141972+08:00",
+      "checkedAt": "2026-12-10T07:38:19.481517+08:00",
       "officialUpdatedAt": "2026-08-25T22:06:48",
       "disposition": "no-full-day-closure"
     },
     "115|8|25|高雄市": {
       "pid": "13086",
-      "checkedAt": "2026-12-09T15:46:44.141972+08:00",
+      "checkedAt": "2026-12-10T07:38:19.481517+08:00",
       "officialUpdatedAt": "2026-08-25T22:06:48",
       "disposition": "manual-closure-type"
     },
     "115|8|24|臺南市": {
       "pid": "13085",
-      "checkedAt": "2026-12-09T15:46:45.235289+08:00",
+      "checkedAt": "2026-12-10T07:38:20.262414+08:00",
       "officialUpdatedAt": "2026-08-24T20:06:54",
       "disposition": "full-day"
     },
     "115|8|24|高雄市": {
       "pid": "13085",
-      "checkedAt": "2026-12-09T15:46:45.235289+08:00",
+      "checkedAt": "2026-12-10T07:38:20.262414+08:00",
       "officialUpdatedAt": "2026-08-24T20:06:54",
       "disposition": "full-day"
     },
     "115|8|23|臺南市": {
       "pid": "13083",
-      "checkedAt": "2026-12-09T15:46:46.291647+08:00",
+      "checkedAt": "2026-12-10T07:38:41.024690+08:00",
       "officialUpdatedAt": "2026-08-23T23:51:45",
       "disposition": "full-day"
     },
     "115|8|23|高雄市": {
       "pid": "13083",
-      "checkedAt": "2026-12-09T15:46:46.291647+08:00",
+      "checkedAt": "2026-12-10T07:38:41.024690+08:00",
       "officialUpdatedAt": "2026-08-23T23:51:45",
       "disposition": "full-day"
     },
@@ -6574,7 +6567,7 @@
   "archiveObservations": {
     "13130": {
       "pid": "13130",
-      "checkedAt": "2026-12-09T15:46:35.170297+08:00",
+      "checkedAt": "2026-12-10T07:35:54.045192+08:00",
       "observations": [
         {
           "pid": "13130",
@@ -6612,7 +6605,7 @@
     },
     "13129": {
       "pid": "13129",
-      "checkedAt": "2026-12-09T15:46:36.043352+08:00",
+      "checkedAt": "2026-12-10T07:36:34.863758+08:00",
       "observations": [
         {
           "pid": "13129",
@@ -6670,17 +6663,17 @@
     },
     "13128": {
       "pid": "13128",
-      "checkedAt": "2026-12-09T15:46:37.455752+08:00",
+      "checkedAt": "2026-12-10T07:36:55.643590+08:00",
       "observations": []
     },
     "13097": {
       "pid": "13097",
-      "checkedAt": "2026-12-09T15:46:38.720680+08:00",
+      "checkedAt": "2026-12-10T07:37:16.408952+08:00",
       "observations": []
     },
     "13095": {
       "pid": "13095",
-      "checkedAt": "2026-12-09T15:46:40.025013+08:00",
+      "checkedAt": "2026-12-10T07:37:37.174533+08:00",
       "observations": [
         {
           "pid": "13095",
@@ -6702,7 +6695,7 @@
     },
     "13093": {
       "pid": "13093",
-      "checkedAt": "2026-12-09T15:46:41.209673+08:00",
+      "checkedAt": "2026-12-10T07:37:37.938786+08:00",
       "observations": [
         {
           "pid": "13093",
@@ -6724,7 +6717,7 @@
     },
     "13090": {
       "pid": "13090",
-      "checkedAt": "2026-12-09T15:46:42.818710+08:00",
+      "checkedAt": "2026-12-10T07:37:58.706423+08:00",
       "observations": [
         {
           "pid": "13090",
@@ -6758,7 +6751,7 @@
     },
     "13086": {
       "pid": "13086",
-      "checkedAt": "2026-12-09T15:46:44.141972+08:00",
+      "checkedAt": "2026-12-10T07:38:19.481517+08:00",
       "observations": [
         {
           "pid": "13086",
@@ -6808,7 +6801,7 @@
     },
     "13085": {
       "pid": "13085",
-      "checkedAt": "2026-12-09T15:46:45.235289+08:00",
+      "checkedAt": "2026-12-10T07:38:20.262414+08:00",
       "observations": [
         {
           "pid": "13085",
@@ -6866,7 +6859,7 @@
     },
     "13083": {
       "pid": "13083",
-      "checkedAt": "2026-12-09T15:46:46.291647+08:00",
+      "checkedAt": "2026-12-10T07:38:41.024690+08:00",
       "observations": [
         {
           "pid": "13083",
